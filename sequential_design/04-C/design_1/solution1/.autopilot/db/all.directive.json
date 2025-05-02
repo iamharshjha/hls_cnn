@@ -1,0 +1,44 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "cnn",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "cnn"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "/media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/04-C/design_1/solution1/directives.tcl",
+    "sourceLine": 7,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "cnn",
+    "id": 1,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "cnn"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "/media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/04-C/design_1/solution1/csynth.tcl",
+    "sourceLine": 17,
+    "success": true
+  }
+]

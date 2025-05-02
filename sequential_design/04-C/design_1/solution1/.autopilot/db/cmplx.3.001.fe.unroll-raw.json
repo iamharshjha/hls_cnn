@@ -1,0 +1,119 @@
+{
+  "0": {
+    "basicblocks": 5,
+    "calls": "3 6 2 4 1 5",
+    "file": "cnn.cc",
+    "fileloc": 152,
+    "instructions": 42,
+    "name": "cnn",
+    "total_instructions": 1028
+  },
+  "1": {
+    "basicblocks": 7,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 102,
+    "instructions": 17,
+    "name": "flattening",
+    "total_instructions": 17
+  },
+  "2": {
+    "basicblocks": 27,
+    "calls": "7",
+    "file": "cnn.cc",
+    "fileloc": 48,
+    "instructions": 72,
+    "loads": {
+      "G": 4,
+      "L": 1
+    },
+    "name": "pointwise_conv",
+    "total_instructions": 86
+  },
+  "3": {
+    "basicblocks": 23,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 13,
+    "instructions": 63,
+    "loads": {
+      "L": 3
+    },
+    "name": "normalization_and_padding",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 63
+  },
+  "4": {
+    "basicblocks": 28,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 65,
+    "instructions": 82,
+    "loads": {
+      "L": 1
+    },
+    "name": "max_pooling",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 82
+  },
+  "5": {
+    "basicblocks": 102,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 114,
+    "instructions": 295,
+    "loads": {
+      "G": 4,
+      "L": 23
+    },
+    "name": "dense_layer_softmax",
+    "stores": {
+      "L": 10
+    },
+    "total_instructions": 640
+  },
+  "6": {
+    "basicblocks": 31,
+    "calls": "7",
+    "file": "cnn.cc",
+    "fileloc": 29,
+    "instructions": 84,
+    "loads": {
+      "G": 1,
+      "L": 2
+    },
+    "name": "depthwise_conv",
+    "total_instructions": 98
+  },
+  "7": {
+    "basicblocks": 10,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 8,
+    "instructions": 14,
+    "name": "relu",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 14
+  },
+  "8": {
+    "basicblocks": 161,
+    "calls": "",
+    "file": "hls_exp_apfixed.h",
+    "fileloc": 13,
+    "instructions": 321,
+    "loads": {
+      "G": 3
+    },
+    "name": "exp<17, 7>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 321
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "0": {
+    "basicblocks": 45,
+    "calls": "1",
+    "file": "cnn.cc",
+    "fileloc": 209,
+    "instructions": 522,
+    "loads": {
+      "G": 30,
+      "L": 62,
+      "T": 1
+    },
+    "name": "cnn",
+    "stores": {
+      "L": 10
+    },
+    "total_instructions": 621
+  },
+  "1": {
+    "basicblocks": 13,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 176,
+    "instructions": 99,
+    "loads": {
+      "G": 2,
+      "L": 6
+    },
+    "name": "dense_layer_softmax",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 99
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "6 3 1 4 2 7",
+    "file": "cnn.cc",
+    "fileloc": 130,
+    "instructions": 22,
+    "name": "cnn",
+    "total_instructions": 687
+  },
+  "1": {
+    "basicblocks": 31,
+    "calls": "5",
+    "file": "cnn.cc",
+    "fileloc": 46,
+    "instructions": 88,
+    "loads": {
+      "G": 4,
+      "L": 2
+    },
+    "name": "pointwise_conv",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 102
+  },
+  "2": {
+    "basicblocks": 9,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 86,
+    "instructions": 34,
+    "loads": {
+      "L": 1
+    },
+    "name": "flattening",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 34
+  },
+  "3": {
+    "basicblocks": 31,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 27,
+    "instructions": 82,
+    "loads": {
+      "G": 1,
+      "L": 1
+    },
+    "name": "depthwise_conv",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 82
+  },
+  "4": {
+    "basicblocks": 20,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 61,
+    "instructions": 60,
+    "loads": {
+      "L": 1
+    },
+    "name": "max_pooling",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 60
+  },
+  "5": {
+    "basicblocks": 10,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 6,
+    "instructions": 14,
+    "name": "relu",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 14
+  },
+  "6": {
+    "basicblocks": 15,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 8,
+    "instructions": 41,
+    "loads": {
+      "L": 1
+    },
+    "name": "normalization_and_padding",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 41
+  },
+  "7": {
+    "basicblocks": 99,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 101,
+    "instructions": 282,
+    "loads": {
+      "G": 2,
+      "L": 11
+    },
+    "name": "dense_layer_softmax",
+    "stores": {
+      "L": 7
+    },
+    "total_instructions": 346
+  }
+}

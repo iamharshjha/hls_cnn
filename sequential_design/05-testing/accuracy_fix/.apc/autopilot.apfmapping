@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="cnn.cc" path="/media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/cnn.cc"/>
+  </source>
+  <testbench>
+    <originFiles name="cnn_tb.cc" path="/media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/cnn_tb.cc"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>

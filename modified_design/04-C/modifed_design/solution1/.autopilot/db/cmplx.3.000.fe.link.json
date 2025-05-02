@@ -1,0 +1,262 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "11 5 1 7 8 12 14 18 20",
+    "file": "cnn.cc",
+    "fileloc": 209,
+    "instructions": 66,
+    "name": "cnn",
+    "total_instructions": 5035
+  },
+  "1": {
+    "basicblocks": 19,
+    "calls": "13",
+    "file": "cnn.cc",
+    "fileloc": 52,
+    "instructions": 53,
+    "loads": {
+      "G": 2,
+      "L": 1
+    },
+    "name": "pointwise_conv1",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 60
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 316,
+    "instructions": 8,
+    "name": "expv",
+    "total_instructions": 109
+  },
+  "11": {
+    "basicblocks": 19,
+    "calls": "6",
+    "file": "cnn.cc",
+    "fileloc": 14,
+    "instructions": 50,
+    "loads": {
+      "L": 1
+    },
+    "name": "normalization_and_padding",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 2200
+  },
+  "12": {
+    "basicblocks": 25,
+    "calls": "13",
+    "file": "cnn.cc",
+    "fileloc": 117,
+    "instructions": 68,
+    "loads": {
+      "G": 2,
+      "L": 1
+    },
+    "name": "pointwise_conv2",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 75
+  },
+  "13": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 9,
+    "instructions": 7,
+    "name": "relu",
+    "total_instructions": 7
+  },
+  "14": {
+    "basicblocks": 36,
+    "calls": "9",
+    "file": "cnn.cc",
+    "fileloc": 135,
+    "instructions": 79,
+    "loads": {
+      "L": 1
+    },
+    "name": "max_pooling2",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 80
+  },
+  "15": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 340,
+    "instructions": 24,
+    "name": "mantissa",
+    "total_instructions": 178
+  },
+  "16": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 283,
+    "instructions": 55,
+    "loads": {
+      "L": 1
+    },
+    "name": "fp_struct",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 318
+  },
+  "17": {
+    "basicblocks": 1,
+    "calls": "19",
+    "file": "expfloat.cpp",
+    "fileloc": 15,
+    "instructions": 2,
+    "name": "exp",
+    "total_instructions": 4
+  },
+  "18": {
+    "basicblocks": 19,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 161,
+    "instructions": 42,
+    "loads": {
+      "L": 1
+    },
+    "name": "flattening",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 42
+  },
+  "19": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_exp_float.cpp",
+    "fileloc": 15,
+    "instructions": 2,
+    "name": "exp",
+    "total_instructions": 2
+  },
+  "2": {
+    "basicblocks": 16,
+    "calls": "16 15 10 10 4 4",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 12,
+    "instructions": 133,
+    "loads": {
+      "L": 1
+    },
+    "name": "generic_cast_IEEE754<signed char, AP_TRN_ZERO, float>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 2146
+  },
+  "20": {
+    "basicblocks": 33,
+    "calls": "17 6",
+    "file": "cnn.cc",
+    "fileloc": 176,
+    "instructions": 119,
+    "loads": {
+      "G": 2,
+      "L": 9
+    },
+    "name": "dense_layer_softmax",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 2273
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "2",
+    "file": "hls_case_IEEE754.h",
+    "fileloc": 116,
+    "instructions": 2,
+    "name": "generic_cast_IEEE754<signed char, float>",
+    "total_instructions": 2148
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 349,
+    "instructions": 4,
+    "name": "__signbit",
+    "total_instructions": 9
+  },
+  "5": {
+    "basicblocks": 25,
+    "calls": "13",
+    "file": "cnn.cc",
+    "fileloc": 32,
+    "instructions": 63,
+    "loads": {
+      "G": 1,
+      "L": 1
+    },
+    "name": "depthwise_conv1",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 70
+  },
+  "6": {
+    "basicblocks": 1,
+    "calls": "3",
+    "file": "lib_floatconversion.cpp",
+    "fileloc": 49,
+    "instructions": 2,
+    "name": "__hls_fptosi_float_i8",
+    "total_instructions": 2150
+  },
+  "7": {
+    "basicblocks": 36,
+    "calls": "9",
+    "file": "cnn.cc",
+    "fileloc": 67,
+    "instructions": 79,
+    "loads": {
+      "L": 1
+    },
+    "name": "max_pooling1",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 80
+  },
+  "8": {
+    "basicblocks": 31,
+    "calls": "13",
+    "file": "cnn.cc",
+    "fileloc": 95,
+    "instructions": 82,
+    "loads": {
+      "G": 2,
+      "L": 1
+    },
+    "name": "depthwise_conv2",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 89
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "limits",
+    "fileloc": 524,
+    "instructions": 1,
+    "name": "min",
+    "total_instructions": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "0": {
+    "basicblocks": 79,
+    "calls": "1",
+    "file": "cnn.cc",
+    "fileloc": 152,
+    "instructions": 386,
+    "loads": {
+      "G": 5,
+      "L": 9,
+      "T": 1
+    },
+    "name": "cnn",
+    "stores": {
+      "L": 9,
+      "T": 1
+    },
+    "total_instructions": 494
+  },
+  "1": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "hls_exp_apfixed.h",
+    "fileloc": 13,
+    "instructions": 108,
+    "loads": {
+      "G": 3
+    },
+    "name": "exp<17, 7>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 108
+  }
+}

@@ -1,0 +1,1154 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_cnn.pp.0.cc
+Args:            
+  - Callee:          __cxx_global_var_init
+    DebugLoc:        { File: ./conv_weights.h, Line: 5, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_cnn.pp.0.cc
+    DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_cnn.pp.0.cc
+Args:            
+  - Callee:          __cxx_global_var_init.1
+    DebugLoc:        { File: ./conv_weights.h, Line: 15, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_cnn.pp.0.cc
+    DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_cnn.pp.0.cc
+Args:            
+  - Callee:          __cxx_global_var_init.2
+    DebugLoc:        { File: ./conv_weights.h, Line: 19, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_cnn.pp.0.cc
+    DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_cnn.pp.0.cc
+Args:            
+  - Callee:          __cxx_global_var_init.3
+    DebugLoc:        { File: ./dense_weights.h, Line: 5, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_cnn.pp.0.cc
+    DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_cnn.pp.0.cc
+Args:            
+  - Callee:          __cxx_global_var_init.4
+    DebugLoc:        { File: ./dense_weights.h, Line: 18, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_cnn.pp.0.cc
+    DebugLoc:        { File: /media/harsh/b35f7a95-fe78-4299-b41d-20977c45f88a/Disk_D/new_proj/sequential_design/05-testing/accuracy_fix/solution1/.autopilot/db/cnn.pp.0.cc, 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 55, Column: 35 }
+Function:        _Z14pointwise_convPA28_A1_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPA28_A4_S2_
+Args:            
+  - Callee:          'relu(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: cnn.cc, Line: 6, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'pointwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4])'
+    DebugLoc:        { File: cnn.cc, Line: 49, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: '/wrk/ci/prod/2024.2/hls_product/continuous/495/2024.2/src/shared/hls/clib/hlsmath/src/c++/expfloat.cpp', 
+                   Line: 22, Column: 9 }
+Function:        _ZN3hls4expfEf
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'exp_reduce_::exp(float)'
+    DebugLoc:        { File: /wrk/ci/prod/2024.2/hls_product/continuous/495/2024.2/src/shared/hls/clib/hlsmath/src/common/hls_exp_float.cpp, 
+                       Line: 15, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::expf(float)'
+    DebugLoc:        { File: '/wrk/ci/prod/2024.2/hls_product/continuous/495/2024.2/src/shared/hls/clib/hlsmath/src/c++/expfloat.cpp', 
+                       Line: 20, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: cnn.cc, Line: 120, Column: 22 }
+Function:        _Z19dense_layer_softmaxP8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::expf(float)'
+    DebugLoc:        { File: '/wrk/ci/prod/2024.2/hls_product/continuous/495/2024.2/src/shared/hls/clib/hlsmath/src/c++/expfloat.cpp', 
+                       Line: 20, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'dense_layer_softmax(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 101, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 138, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'normalization_and_padding(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [34][1])'
+    DebugLoc:        { File: cnn.cc, Line: 11, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 139, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'depthwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [34][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1])'
+    DebugLoc:        { File: cnn.cc, Line: 30, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 140, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'pointwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4])'
+    DebugLoc:        { File: cnn.cc, Line: 49, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 141, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'max_pooling(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [14][4])'
+    DebugLoc:        { File: cnn.cc, Line: 64, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 142, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'flattening(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [14][4], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 89, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 143, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'dense_layer_softmax(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 101, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 55, Column: 35 }
+Function:        _Z14pointwise_convPA28_A1_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPA28_A4_S2_
+Args:            
+  - Callee:          'relu(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: cnn.cc, Line: 6, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'pointwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4])'
+    DebugLoc:        { File: cnn.cc, Line: 49, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 138, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'normalization_and_padding(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [34][1])'
+    DebugLoc:        { File: cnn.cc, Line: 11, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 139, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'depthwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [34][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1])'
+    DebugLoc:        { File: cnn.cc, Line: 30, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 140, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'pointwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4])'
+    DebugLoc:        { File: cnn.cc, Line: 49, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 141, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'max_pooling(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [14][4])'
+    DebugLoc:        { File: cnn.cc, Line: 64, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 142, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'flattening(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [14][4], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 89, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 143, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'dense_layer_softmax(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 101, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_cnn_ir
+Args:            
+  - Callee:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_cnn_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: cnn.cc, Line: 49, Column: 0 }
+Function:        _Z14pointwise_convPA28_A1_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPA28_A4_S2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'relu(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: cnn.cc, Line: 6, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'pointwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4])'
+    DebugLoc:        { File: cnn.cc, Line: 49, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'normalization_and_padding(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [34][1])'
+    DebugLoc:        { File: cnn.cc, Line: 11, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'depthwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [34][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1])'
+    DebugLoc:        { File: cnn.cc, Line: 30, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'pointwise_conv(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][1], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4])'
+    DebugLoc:        { File: cnn.cc, Line: 49, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'max_pooling(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28][4], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [14][4])'
+    DebugLoc:        { File: cnn.cc, Line: 64, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'flattening(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [14][4], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 89, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            img
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '16'
+  - String:          '-bits'
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:103:28'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_108_2
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:108:27'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_118_3
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:118:23'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_125_4
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:125:23'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_14_2
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:14:26'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_21_4
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:21:26'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_32_2
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:32:26'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_52_3
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:52:30'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_67_3
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:67:30'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_93_3
+  - String:          '> at '
+  - LoopLoc:         'cnn.cc:93:30'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: cnn.cc, Line: 69, Column: 34 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_69_4
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: cnn.cc, Line: 70, Column: 38 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_70_5
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: cnn.cc, Line: 34, Column: 30 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_34_3
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: cnn.cc, Line: 35, Column: 34 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_35_4
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_69_4
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:69:34'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_70_5
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:70:38'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_70_5
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:70:38'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_34_3
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:34:30'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_35_4
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:35:34'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_35_4
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:35:34'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_35_4
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:35:34'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_35_4
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:35:34'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_35_4
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:35:34'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_35_4
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:35:34'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_35_4
+  - String:          ''' ('
+  - LoopLoc:         'cnn.cc:35:34'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          cnn
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoSmallArrayPartition
+DebugLoc:        { File: ./conv_weights.h, Line: 15, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Automatically partitioning small array '''
+  - Value:           conv_pointwise_weights
+  - String:          ''' completely based on array size.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoSmallArrayPartition
+DebugLoc:        { File: ./conv_weights.h, Line: 19, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Automatically partitioning small array '''
+  - Value:           conv_biases
+  - String:          ''' completely based on array size.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayPromotion
+DebugLoc:        { File: cnn.cc, Line: 132, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Automatically partitioning array '''
+  - Value:           pad_img
+    DebugLoc:        { File: cnn.cc, Line: 10, Column: 12 }
+  - String:          ''' dimension '
+  - Dim:             '3'
+  - String:          ' completely based on constant index.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayPromotion
+DebugLoc:        { File: cnn.cc, Line: 133, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Automatically partitioning array '''
+  - Value:           dw_out
+  - String:          ''' dimension '
+  - Dim:             '3'
+  - String:          ' completely based on constant index.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: ./conv_weights.h, Line: 19, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=conv_biases'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  cnn
+  - String:          ' '
+  - varLoc:          './conv_weights.h:19:0'
+  - String:          ' '
+  - VarName:         conv_biases
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: ./conv_weights.h, Line: 19, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            conv_biases
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: ./conv_weights.h, Line: 15, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=conv_pointwise_weights'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  cnn
+  - String:          ' '
+  - varLoc:          './conv_weights.h:15:0'
+  - String:          ' '
+  - VarName:         conv_pointwise_weights
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: ./conv_weights.h, Line: 15, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            conv_pointwise_weights
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: cnn.cc, Line: 132, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=cyclic factor=7 variable=pad_img'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  cnn
+  - String:          ' '
+  - varLoc:          'cnn.cc:132:12'
+  - String:          ' '
+  - VarName:         pad_img
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: cnn.cc, Line: 132, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            cyclic
+  - String:          ' factor='
+  - Factor:          '7'
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            pad_img
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: cnn.cc, Line: 132, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=3 type=complete  variable=pad_img'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  cnn
+  - String:          ' '
+  - varLoc:          'cnn.cc:132:12'
+  - String:          ' '
+  - VarName:         pad_img
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: cnn.cc, Line: 132, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '3'
+  - String:          ''' for array '''
+  - Name:            pad_img
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: cnn.cc, Line: 132, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=2 type=cyclic factor=7 variable=pad_img'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  cnn
+  - String:          ' '
+  - varLoc:          'cnn.cc:132:12'
+  - String:          ' '
+  - VarName:         pad_img
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: cnn.cc, Line: 132, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            cyclic
+  - String:          ' factor='
+  - Factor:          '7'
+  - String:          ' dim='
+  - Dim:             '2'
+  - String:          ''' for array '''
+  - Name:            pad_img
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: cnn.cc, Line: 133, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=3 type=complete  variable=dw_out'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  cnn
+  - String:          ' '
+  - varLoc:          'cnn.cc:133:12'
+  - String:          ' '
+  - VarName:         dw_out
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: cnn.cc, Line: 133, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '3'
+  - String:          ''' for array '''
+  - Name:            dw_out
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: cnn.cc, Line: 134, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=2 type=cyclic factor=2 variable=pw_out'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  cnn
+  - String:          ' '
+  - varLoc:          'cnn.cc:134:12'
+  - String:          ' '
+  - VarName:         pw_out
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: cnn.cc, Line: 134, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            cyclic
+  - String:          ' factor='
+  - Factor:          '2'
+  - String:          ' dim='
+  - Dim:             '2'
+  - String:          ''' for array '''
+  - Name:            pw_out
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./conv_weights.h, Line: 15, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          conv_pointwise_weights
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./conv_weights.h, Line: 19, Column: 0 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          conv_biases
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: cnn.cc, Line: 132, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          pad_img
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Cyclic
+  - String:          ' partitioning'
+  - String:          ' with factor '
+  - Factor:          '7'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+  - String:          ' '
+  - Mode:            Cyclic
+  - String:          ' partitioning'
+  - String:          ' with factor '
+  - Factor:          '7'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '3'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: cnn.cc, Line: 133, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          dw_out
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '3'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: cnn.cc, Line: 134, Column: 12 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          pw_out
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Cyclic
+  - String:          ' partitioning'
+  - String:          ' with factor '
+  - Factor:          '2'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: cnn.cc, Line: 143, Column: 5 }
+Function:        _Z3cnnPA28_8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_
+Args:            
+  - Callee:          'dense_layer_softmax(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 101, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [28], ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: cnn.cc, Line: 130, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...

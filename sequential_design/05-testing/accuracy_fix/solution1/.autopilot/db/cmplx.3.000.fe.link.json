@@ -1,0 +1,189 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "7 2 1 6 15 11",
+    "file": "cnn.cc",
+    "fileloc": 130,
+    "instructions": 42,
+    "name": "cnn",
+    "total_instructions": 3146
+  },
+  "1": {
+    "basicblocks": 19,
+    "calls": "14",
+    "file": "cnn.cc",
+    "fileloc": 46,
+    "instructions": 79,
+    "loads": {
+      "L": 1
+    },
+    "name": "pointwise_conv",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 628
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "dense_weights.h",
+    "fileloc": 18,
+    "instructions": 11,
+    "name": "__cxx_global_var_init.4",
+    "total_instructions": 3871
+  },
+  "11": {
+    "basicblocks": 29,
+    "calls": "9",
+    "file": "cnn.cc",
+    "fileloc": 101,
+    "instructions": 132,
+    "loads": {
+      "G": 1,
+      "L": 3
+    },
+    "name": "dense_layer_softmax",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 1679
+  },
+  "12": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "conv_weights.h",
+    "fileloc": 19,
+    "instructions": 5,
+    "name": "__cxx_global_var_init.2",
+    "total_instructions": 1549
+  },
+  "13": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_exp_float.cpp",
+    "fileloc": 15,
+    "instructions": 2,
+    "name": "exp",
+    "total_instructions": 2
+  },
+  "14": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 6,
+    "instructions": 9,
+    "loads": {
+      "L": 1
+    },
+    "name": "relu",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 148
+  },
+  "15": {
+    "basicblocks": 19,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 86,
+    "instructions": 44,
+    "loads": {
+      "L": 1
+    },
+    "name": "flattening",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 44
+  },
+  "2": {
+    "basicblocks": 25,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 27,
+    "instructions": 74,
+    "loads": {
+      "L": 1
+    },
+    "name": "depthwise_conv",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 489
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "conv_weights.h",
+    "fileloc": 15,
+    "instructions": 5,
+    "name": "__cxx_global_var_init.1",
+    "total_instructions": 1549
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "conv_weights.h",
+    "fileloc": 5,
+    "instructions": 50,
+    "name": "__cxx_global_var_init",
+    "total_instructions": 18964
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "4 3 12 8 10",
+    "file": "cnn.pp.0.cc",
+    "fileloc": 0,
+    "instructions": 6,
+    "name": "",
+    "total_instructions": 3060020
+  },
+  "6": {
+    "basicblocks": 36,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 61,
+    "instructions": 91,
+    "loads": {
+      "L": 3
+    },
+    "name": "max_pooling",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 151
+  },
+  "7": {
+    "basicblocks": 25,
+    "calls": "",
+    "file": "cnn.cc",
+    "fileloc": 8,
+    "instructions": 63,
+    "loads": {
+      "L": 2
+    },
+    "name": "normalization_and_padding",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 113
+  },
+  "8": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "dense_weights.h",
+    "fileloc": 5,
+    "instructions": 7841,
+    "name": "__cxx_global_var_init.3",
+    "total_instructions": 3034081
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "13",
+    "file": "expfloat.cpp",
+    "fileloc": 20,
+    "instructions": 2,
+    "name": "expf",
+    "total_instructions": 4
+  }
+}
